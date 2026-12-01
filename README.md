@@ -1,4 +1,5 @@
 # Information Model
+*(OpenDEA: dea-information-models)*
 
 > A formal model that specifies the structure, semantics, and constraints of information for a domain - the conceptual or logical blueprint from which Data Entities are shaped and Information Assets take form. Distinct from Information Class (the sensitivity/regulatory band) and Information Asset (the consumable form).
 
