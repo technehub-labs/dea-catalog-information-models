@@ -379,8 +379,9 @@ The repository includes:
 - Canonical entity records and per-record documentation.
 - Committed model artefacts.
 - Evidence and authorship reconciliation controls.
+- Model-artifact contract and record-to-artifact binding validation.
 - Catalogue index generation and strict freshness validation.
-- CI workflows for catalogue, allocation and authorship validation.
+- CI workflows for catalogue, model-artifact, allocation and authorship validation.
 
 ### Local validation
 
@@ -394,6 +395,7 @@ python3 scripts/regenerate_catalog.py --schema catalog-index-schema/catalog-inde
 python3 scripts/check_catalog_index.py --strict --schema catalog-index-schema/catalog-index-schema.json
 python3 scripts/check_schema.py
 python3 scripts/check_record_documentation.py
+python3 scripts/check_model_artifact.py
 python3 scripts/check_authorship.py --strict
 ```
 
