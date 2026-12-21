@@ -25,19 +25,19 @@ The register intentionally does not prescribe missing attributes. Proposed enric
 | `dea:information-model-bill-of-material-9skzte` | `objects:object-bill-of-material-9skzte` | [`models/bill-of-material-9skzte.yaml`](../models/bill-of-material-9skzte.yaml) | 5 | `billofmaterial9skzteId`, `name`, `lifecycleState`, `ecfClassification`, `supportsServices` | Template with generic extension | Not assessed |
 | `dea:information-model-budget-h77u8h` | `objects:object-budget-h77u8h` | [`models/budget-h77u8h.yaml`](../models/budget-h77u8h.yaml) | 4 | `budgeth77u8hId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-business-case-et8p4e` | `objects:object-business-case-et8p4e` | [`models/business-case-et8p4e.yaml`](../models/business-case-et8p4e.yaml) | 4 | `businesscaseet8p4eId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
-| `dea:information-model-candidate-party-s8q2mk` | `objects:object-candidate-party-s8q2mk` | [`models/candidate-party-s8q2mk.yaml`](../models/candidate-party-s8q2mk.yaml) | 4 | `candidatepartys8q2mkId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-candidate-party-s8q2mk` | `objects:object-candidate-party-s8q2mk` | [`models/candidate-party-s8q2mk.yaml`](../models/candidate-party-s8q2mk.yaml) | 4 | `candidatepartys8q2mkId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-care-encounter-8enzdc` | `objects:object-care-encounter-8enzdc` | [`models/care-encounter-8enzdc.yaml`](../models/care-encounter-8enzdc.yaml) | 6 | `careencounter8enzdcId`, `name`, `lifecycleState`, `ecfClassification`, `customerRef`, `resourceRefs` | Template with generic extension | Not assessed |
-| `dea:information-model-citizen-2xqsse` | `objects:object-citizen-2xqsse` | [`models/citizen-2xqsse.yaml`](../models/citizen-2xqsse.yaml) | 4 | `citizen2xqsseId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-citizen-2xqsse` | `objects:object-citizen-2xqsse` | [`models/citizen-2xqsse.yaml`](../models/citizen-2xqsse.yaml) | 4 | `citizen2xqsseId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-configuration-item-tsn3ex` | `objects:object-configuration-item-tsn3ex` | [`models/configuration-item-tsn3ex.yaml`](../models/configuration-item-tsn3ex.yaml) | 4 | `configurationitemtsn3exId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-consent-record-gacq7d` | `objects:object-consent-record-gacq7d` | [`models/consent-record-gacq7d.yaml`](../models/consent-record-gacq7d.yaml) | 5 | `consentrecordgacq7dId`, `name`, `lifecycleState`, `ecfClassification`, `counterpartyRef` | Template with generic extension | Not assessed |
 | `dea:information-model-contract-w24y9z` | `objects:object-contract-w24y9z` | [`models/contract-w24y9z.yaml`](../models/contract-w24y9z.yaml) | 5 | `contractw24y9zId`, `name`, `lifecycleState`, `ecfClassification`, `counterpartyRef` | Template with generic extension | Not assessed |
 | `dea:information-model-course-section-j4fdpq` | `objects:object-course-section-j4fdpq` | [`models/course-section-j4fdpq.yaml`](../models/course-section-j4fdpq.yaml) | 6 | `coursesectionj4fdpqId`, `name`, `lifecycleState`, `ecfClassification`, `customerRef`, `resourceRefs` | Template with generic extension | Not assessed |
 | `dea:information-model-coverage-area-vf8sfv` | `objects:object-coverage-area-vf8sfv` | [`models/coverage-area-vf8sfv.yaml`](../models/coverage-area-vf8sfv.yaml) | 5 | `coverageareavf8sfvId`, `name`, `lifecycleState`, `ecfClassification`, `supportsServices` | Template with generic extension | Not assessed |
 | `dea:information-model-credit-note-k6nktp` | `objects:object-credit-note-k6nktp` | [`models/credit-note-k6nktp.yaml`](../models/credit-note-k6nktp.yaml) | 4 | `creditnotek6nktpId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
-| `dea:information-model-customer` | `objects:object-customer-2qvphc` | [`models/customer.yaml`](../models/customer.yaml) | 7 | `customerId`, `partyType`, `name`, `contactPoints`, `segments`, `status`, `externalRefs` | Domain-specific starting point | Not assessed |
+| `dea:information-model-customer` | `objects:object-customer-2qvphc` | [`models/customer.yaml`](../models/customer.yaml) | 7 | `customerId`, `partyType`, `name`, `contactPoints`, `segments`, `status`, `externalRefs` | Domain-specific starting point | Enrichment required |
 | `dea:information-model-deposit-account-u6hdbe` | `objects:object-deposit-account-u6hdbe` | [`models/deposit-account-u6hdbe.yaml`](../models/deposit-account-u6hdbe.yaml) | 4 | `depositaccountu6hdbeId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-education-program-n6mp9m` | `objects:object-education-program-n6mp9m` | [`models/education-program-n6mp9m.yaml`](../models/education-program-n6mp9m.yaml) | 5 | `educationprogramn6mp9mId`, `name`, `lifecycleState`, `ecfClassification`, `productRefs` | Template with generic extension | Not assessed |
-| `dea:information-model-employee-phbzym` | `objects:object-employee-phbzym` | [`models/employee-phbzym.yaml`](../models/employee-phbzym.yaml) | 4 | `employeephbzymId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-employee-phbzym` | `objects:object-employee-phbzym` | [`models/employee-phbzym.yaml`](../models/employee-phbzym.yaml) | 4 | `employeephbzymId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-environment-npd5vt` | `objects:object-environment-npd5vt` | [`models/environment-npd5vt.yaml`](../models/environment-npd5vt.yaml) | 4 | `environmentnpd5vtId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-feature-flag-p5gzf7` | `objects:object-feature-flag-p5gzf7` | [`models/feature-flag-p5gzf7.yaml`](../models/feature-flag-p5gzf7.yaml) | 4 | `featureflagp5gzf7Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-forecast-um3az3` | `objects:object-forecast-um3az3` | [`models/forecast-um3az3.yaml`](../models/forecast-um3az3.yaml) | 4 | `forecastum3az3Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
@@ -53,14 +53,14 @@ The register intentionally does not prescribe missing attributes. Proposed enric
 | `dea:information-model-license-na3j53` | `objects:object-license-na3j53` | [`models/license-na3j53.yaml`](../models/license-na3j53.yaml) | 5 | `licensena3j53Id`, `name`, `lifecycleState`, `ecfClassification`, `counterpartyRef` | Template with generic extension | Not assessed |
 | `dea:information-model-loan-byjy28` | `objects:object-loan-byjy28` | [`models/loan-byjy28.yaml`](../models/loan-byjy28.yaml) | 4 | `loanbyjy28Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-manufacturing-lot-pkbqev` | `objects:object-manufacturing-lot-pkbqev` | [`models/manufacturing-lot-pkbqev.yaml`](../models/manufacturing-lot-pkbqev.yaml) | 5 | `manufacturinglotpkbqevId`, `name`, `lifecycleState`, `ecfClassification`, `supportsServices` | Template with generic extension | Not assessed |
-| `dea:information-model-member-vbxqke` | `objects:object-member-vbxqke` | [`models/member-vbxqke.yaml`](../models/member-vbxqke.yaml) | 4 | `membervbxqkeId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-member-vbxqke` | `objects:object-member-vbxqke` | [`models/member-vbxqke.yaml`](../models/member-vbxqke.yaml) | 4 | `membervbxqkeId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-network-asset-wee4fw` | `objects:object-network-asset-wee4fw` | [`models/network-asset-wee4fw.yaml`](../models/network-asset-wee4fw.yaml) | 5 | `networkassetwee4fwId`, `name`, `lifecycleState`, `ecfClassification`, `supportsServices` | Template with generic extension | Not assessed |
 | `dea:information-model-offboarding-plan-djz4md` | `objects:object-offboarding-plan-djz4md` | [`models/offboarding-plan-djz4md.yaml`](../models/offboarding-plan-djz4md.yaml) | 4 | `offboardingplandjz4mdId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-onboarding-program-mrun5r` | `objects:object-onboarding-program-mrun5r` | [`models/onboarding-program-mrun5r.yaml`](../models/onboarding-program-mrun5r.yaml) | 4 | `onboardingprogrammrun5rId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-order` | `objects:object-order-bpy4g4` | [`models/order.yaml`](../models/order.yaml) | 7 | `orderId`, `orderDate`, `customerRef`, `orderLines`, `status`, `requestedFulfilmentDate`, `totalValue` | Domain-specific starting point | Not assessed |
-| `dea:information-model-partner-cfhqx9` | `objects:object-partner-cfhqx9` | [`models/partner-cfhqx9.yaml`](../models/partner-cfhqx9.yaml) | 4 | `partnercfhqx9Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-partner-cfhqx9` | `objects:object-partner-cfhqx9` | [`models/partner-cfhqx9.yaml`](../models/partner-cfhqx9.yaml) | 4 | `partnercfhqx9Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-party-credential-kaqfq8` | `objects:object-party-credential-kaqfq8` | [`models/party-credential-kaqfq8.yaml`](../models/party-credential-kaqfq8.yaml) | 4 | `partycredentialkaqfq8Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
-| `dea:information-model-patient-w8ry62` | `objects:object-patient-w8ry62` | [`models/patient-w8ry62.yaml`](../models/patient-w8ry62.yaml) | 4 | `patientw8ry62Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-patient-w8ry62` | `objects:object-patient-w8ry62` | [`models/patient-w8ry62.yaml`](../models/patient-w8ry62.yaml) | 4 | `patientw8ry62Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-payment-kgsvrg` | `objects:object-payment-kgsvrg` | [`models/payment-kgsvrg.yaml`](../models/payment-kgsvrg.yaml) | 4 | `paymentkgsvrgId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-performance-review-k3k7n6` | `objects:object-performance-review-k3k7n6` | [`models/performance-review-k3k7n6.yaml`](../models/performance-review-k3k7n6.yaml) | 4 | `performancereviewk3k7n6Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-policy-nd2t4y` | `objects:object-policy-nd2t4y` | [`models/policy-nd2t4y.yaml`](../models/policy-nd2t4y.yaml) | 5 | `policynd2t4yId`, `name`, `lifecycleState`, `ecfClassification`, `counterpartyRef` | Template with generic extension | Not assessed |
@@ -82,10 +82,10 @@ The register intentionally does not prescribe missing attributes. Proposed enric
 | `dea:information-model-shipment-mb7wgn` | `objects:object-shipment-mb7wgn` | [`models/shipment-mb7wgn.yaml`](../models/shipment-mb7wgn.yaml) | 6 | `shipmentmb7wgnId`, `name`, `lifecycleState`, `ecfClassification`, `customerRef`, `resourceRefs` | Template with generic extension | Not assessed |
 | `dea:information-model-sim-profile-ja8k4x` | `objects:object-sim-profile-ja8k4x` | [`models/sim-profile-ja8k4x.yaml`](../models/sim-profile-ja8k4x.yaml) | 4 | `simprofileja8k4xId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-stock-keeping-unit-x6rq8r` | `objects:object-stock-keeping-unit-x6rq8r` | [`models/stock-keeping-unit-x6rq8r.yaml`](../models/stock-keeping-unit-x6rq8r.yaml) | 5 | `stockkeepingunitx6rq8rId`, `name`, `lifecycleState`, `ecfClassification`, `productRefs` | Template with generic extension | Not assessed |
-| `dea:information-model-subscriber-muj94k` | `objects:object-subscriber-muj94k` | [`models/subscriber-muj94k.yaml`](../models/subscriber-muj94k.yaml) | 4 | `subscribermuj94kId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-subscriber-muj94k` | `objects:object-subscriber-muj94k` | [`models/subscriber-muj94k.yaml`](../models/subscriber-muj94k.yaml) | 4 | `subscribermuj94kId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-subscription-3v98yb` | `objects:object-subscription-3v98yb` | [`models/subscription-3v98yb.yaml`](../models/subscription-3v98yb.yaml) | 5 | `subscription3v98ybId`, `name`, `lifecycleState`, `ecfClassification`, `productRefs` | Template with generic extension | Not assessed |
 | `dea:information-model-sunset-plan-34225t` | `objects:object-sunset-plan-34225t` | [`models/sunset-plan-34225t.yaml`](../models/sunset-plan-34225t.yaml) | 4 | `sunsetplan34225tId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
-| `dea:information-model-supplier-g7m7fu` | `objects:object-supplier-g7m7fu` | [`models/supplier-g7m7fu.yaml`](../models/supplier-g7m7fu.yaml) | 4 | `supplierg7m7fuId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
+| `dea:information-model-supplier-g7m7fu` | `objects:object-supplier-g7m7fu` | [`models/supplier-g7m7fu.yaml`](../models/supplier-g7m7fu.yaml) | 4 | `supplierg7m7fuId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Enrichment required |
 | `dea:information-model-tariff-plan-ah5q9f` | `objects:object-tariff-plan-ah5q9f` | [`models/tariff-plan-ah5q9f.yaml`](../models/tariff-plan-ah5q9f.yaml) | 5 | `tariffplanah5q9fId`, `name`, `lifecycleState`, `ecfClassification`, `productRefs` | Template with generic extension | Not assessed |
 | `dea:information-model-tax-record-zwqfpa` | `objects:object-tax-record-zwqfpa` | [`models/tax-record-zwqfpa.yaml`](../models/tax-record-zwqfpa.yaml) | 4 | `taxrecordzwqfpaId`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-ticket-2cudww` | `objects:object-ticket-2cudww` | [`models/ticket-2cudww.yaml`](../models/ticket-2cudww.yaml) | 6 | `ticket2cudwwId`, `name`, `lifecycleState`, `ecfClassification`, `customerRef`, `resourceRefs` | Template with generic extension | Not assessed |
@@ -93,7 +93,11 @@ The register intentionally does not prescribe missing attributes. Proposed enric
 | `dea:information-model-transformation-plan-mpsz65` | `objects:object-transformation-plan-mpsz65` | [`models/transformation-plan-mpsz65.yaml`](../models/transformation-plan-mpsz65.yaml) | 4 | `transformationplanmpsz65Id`, `name`, `lifecycleState`, `ecfClassification` | Template-minimal | Not assessed |
 | `dea:information-model-usage-record-nax3b6` | `objects:object-usage-record-nax3b6` | [`models/usage-record-nax3b6.yaml`](../models/usage-record-nax3b6.yaml) | 6 | `usagerecordnax3b6Id`, `name`, `lifecycleState`, `ecfClassification`, `customerRef`, `resourceRefs` | Template with generic extension | Not assessed |
 
-## 3. Assessment status vocabulary
+## 3. Party-Relationship tranche 1
+
+The initial evidence-based review of Candidate, Citizen, Customer, Employee, Member, Partner, Patient, Subscriber and Supplier is recorded in [Party-Relationship Tranche 1 Assessment](assessments/PARTY-RELATIONSHIP-TRANCHE-1.md). All nine are marked **Enrichment required**; this does not revoke canonical status or authorise unsupported additions. The assessment records D1–D7 scores, confirmed findings and open corroboration questions.
+
+## 4. Assessment status vocabulary
 
 Use one of the following status values after review:
 
@@ -105,7 +109,7 @@ Use one of the following status values after review:
 - `Evidence hold` — evidence is insufficient to support material semantics or canonical reliance.
 - `Representation defect` — mandatory record/artefact/relationship integrity checks fail.
 
-## 4. Required review evidence
+## 5. Required review evidence
 
 For each row, the review must examine at least:
 
@@ -118,12 +122,12 @@ For each row, the review must examine at least:
 
 Record the D1–D7 scores and rationale in the assessment notes or a linked review artifact. Keep unresolved questions distinct from confirmed defects.
 
-## 5. Priority and sequencing
+## 6. Priority and sequencing
 
 The first review tranche should start with the template-minimal models, then assess template-with-extension models, then conduct a deeper review of the richer Customer, Order and Invoice models. This ordering is a triage heuristic only; a domain-critical model may be brought forward where its operational importance or evidence availability warrants it.
 
 Related models should be reviewed as a domain group where they share parties, products, services, resources, agreements, financial transactions or lifecycle concepts. Do not enrich a single model in isolation if the change affects shared semantics.
 
-## 6. Change control
+## 7. Change control
 
 This register is an assessment aid, not a second catalogue index. Do not hand-edit canonical model facts here as a substitute for updating their source record and artefact. Once a finding is accepted, implement it through a focused change request in the owning catalogue, preserve provenance, regenerate the catalogue index and run all relevant validation.
