@@ -1,7 +1,7 @@
 name: validate-catalogue
 
 # The catalogue gates (CR-IM-CAT-01): parse, pointer, posture, CATALOG
-# freshness, schema projection + record validation, record documentation.
+# freshness, schema projection + record validation, record documentation, model-artifact binding.
 
 on:
   push:
@@ -42,3 +42,5 @@ jobs:
         run: python3 scripts/check_schema.py
       - name: "Step 6: Record documentation standard"
         run: python3 scripts/check_record_documentation.py
+      - name: "Step 7: Model artifact contract and record binding"
+        run: python3 scripts/check_model_artifact.py
