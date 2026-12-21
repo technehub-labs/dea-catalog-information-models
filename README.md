@@ -368,6 +368,10 @@ Do not assume that a conceptual model is already a physical schema. Respect the 
 
 Use the record's evidence, provenance, model scope, constraints and governance fields to establish why the model exists, what it represents and how it achieved canonical status.
 
+## 10. Model quality and portfolio assessment
+
+The catalogue's structural validation is necessary but does not establish that each model is semantically complete or fit for its declared purpose. The [Information Model Quality Standard](./docs/MODEL-QUALITY-STANDARD.md) defines the assessment dimensions, representation checks and review outcomes. The [Portfolio Assessment Register](./docs/MODEL-ASSESSMENT-REGISTER.md) inventories all 74 canonical models and records their review status. Attribute counts are triage signals only; model quality is assessed against business scope and evidence, not a fixed field count.
+
 ## 10. Catalogue inventory and technical controls
 
 The generated [CATALOG.yaml](./CATALOG.yaml) is the machine-readable catalogue index. At the current committed index, the catalogue reports **74 canonical Information Models**. The index, rather than a manually maintained count in this README, is authoritative for current population and record paths.
